@@ -2,33 +2,14 @@
   "updated_at": "2026-09-23",
   "repos": [
     {
-      "description": "Personal portfolio & engineering hub of Omid Zaferi (omid-io)",
-      "homepageUrl": "https://omid-io.github.io",
+      "description": "The first native in-app Multi-Account & Live Quota Switcher for Google Antigravity 2.0",
+      "homepageUrl": "",
       "isFork": false,
-      "name": "omid-io.github.io",
+      "name": "antigravity-account-monitor",
       "parent": null,
-      "repositoryTopics": [
-        {
-          "name": "ai-engineer"
-        },
-        {
-          "name": "developer-portfolio"
-        },
-        {
-          "name": "full-stack"
-        },
-        {
-          "name": "github-pages"
-        },
-        {
-          "name": "portfolio"
-        },
-        {
-          "name": "software-architect"
-        }
-      ],
-      "stargazerCount": 1,
-      "updatedAt": "2026-11-08T04:48:49Z",
+      "repositoryTopics": null,
+      "stargazerCount": 11,
+      "updatedAt": "2026-12-12T21:00:37Z",
       "visibility": "PUBLIC"
     },
     {
@@ -101,6 +82,222 @@
       ],
       "stargazerCount": 2,
       "updatedAt": "2026-11-09T12:27:47Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "🧹 حذف هوشمند تبلیغات، کالاهای سفارشی و اسپانسر شده از دیجی‌کالا | نمایش نتایج ۱۰۰٪ واقعی و ارگانیک",
+      "homepageUrl": "",
+      "isFork": false,
+      "name": "digikala-pure-search",
+      "parent": null,
+      "repositoryTopics": [
+        {
+          "name": "adblock"
+        },
+        {
+          "name": "adblocker"
+        },
+        {
+          "name": "digikala"
+        },
+        {
+          "name": "tampermonkey"
+        },
+        {
+          "name": "userscript"
+        },
+        {
+          "name": "anti-adblock"
+        },
+        {
+          "name": "chrome-extension"
+        },
+        {
+          "name": "ecommerce"
+        },
+        {
+          "name": "iran"
+        },
+        {
+          "name": "persian"
+        },
+        {
+          "name": "shopping-cart"
+        },
+        {
+          "name": "sponsored-products"
+        },
+        {
+          "name": "ublock-origin"
+        },
+        {
+          "name": "filter"
+        },
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "price-filter"
+        }
+      ],
+      "stargazerCount": 11,
+      "updatedAt": "2026-12-10T19:59:26Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "The agent engineering platform.",
+      "homepageUrl": "https://docs.langchain.com/langchain/",
+      "isFork": true,
+      "name": "langchain",
+      "parent": {
+        "id": "R_kgDOIPDwlg",
+        "name": "langchain",
+        "owner": {
+          "id": "O_kgDOB43M6Q",
+          "login": "langchain-ai"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-08T16:20:09Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Build resilient agents.",
+      "homepageUrl": "https://docs.langchain.com/oss/python/langgraph/",
+      "isFork": true,
+      "name": "langgraph",
+      "parent": {
+        "id": "R_kgDOKFU0lQ",
+        "name": "langgraph",
+        "owner": {
+          "id": "O_kgDOB43M6Q",
+          "login": "langchain-ai"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-08T16:20:06Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Smart RTL (Right-to-Left) UI patcher for Antigravity & Antigravity IDE with Persian, Arabic, and Hebrew typography support.",
+      "homepageUrl": "https://www.npmjs.com/package/antigravity-rtl",
+      "isFork": true,
+      "name": "antigravity-rtl",
+      "parent": {
+        "id": "R_kgDOTEq-fQ",
+        "name": "antigravity-rtl",
+        "owner": {
+          "id": "MDQ6VXNlcjI5MTQ5MjQ=",
+          "login": "mmnaderi"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 1,
+      "updatedAt": "2026-10-13T12:35:58Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "",
+      "homepageUrl": "https://omid-io.github.io/FontWoW-2.0",
+      "isFork": true,
+      "name": "FontWoW-2.0",
+      "parent": {
+        "id": "R_kgDOTtlPqA",
+        "name": "FontWoW.github.io",
+        "owner": {
+          "id": "O_kgDOEqdKSw",
+          "login": "FontWoW"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 1,
+      "updatedAt": "2026-10-13T12:36:12Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "The agent that grows with you",
+      "homepageUrl": "https://hermes-agent.nousresearch.com",
+      "isFork": true,
+      "name": "hermes-agent",
+      "parent": {
+        "id": "R_kgDOPRF1Gw",
+        "name": "hermes-agent",
+        "owner": {
+          "id": "O_kgDOB_9BPQ",
+          "login": "NousResearch"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 1,
+      "updatedAt": "2026-10-13T12:36:08Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+      "homepageUrl": "https://docs.microsoft.com/dotnet/core/",
+      "isFork": true,
+      "name": "runtime",
+      "parent": {
+        "id": "MDEwOlJlcG9zaXRvcnkyMTA3MTYwMDU=",
+        "name": "runtime",
+        "owner": {
+          "id": "MDEyOk9yZ2FuaXphdGlvbjkxNDE5NjE=",
+          "login": "dotnet"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 1,
+      "updatedAt": "2026-10-13T12:36:35Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Personal portfolio & engineering hub of Omid Zaferi (omid-io)",
+      "homepageUrl": "https://omid-io.github.io",
+      "isFork": false,
+      "name": "omid-io.github.io",
+      "parent": null,
+      "repositoryTopics": [
+        {
+          "name": "ai-engineer"
+        },
+        {
+          "name": "developer-portfolio"
+        },
+        {
+          "name": "full-stack"
+        },
+        {
+          "name": "github-pages"
+        },
+        {
+          "name": "portfolio"
+        },
+        {
+          "name": "software-architect"
+        }
+      ],
+      "stargazerCount": 1,
+      "updatedAt": "2026-11-08T04:48:49Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+      "homepageUrl": "",
+      "isFork": true,
+      "name": "ripgrep",
+      "parent": {
+        "id": "MDEwOlJlcG9zaXRvcnk1MzYzMTk0NQ==",
+        "name": "ripgrep",
+        "owner": {
+          "id": "MDQ6VXNlcjQ1NjY3NA==",
+          "login": "BurntSushi"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-08T16:20:19Z",
       "visibility": "PUBLIC"
     },
     {
@@ -188,107 +385,6 @@
       "visibility": "PUBLIC"
     },
     {
-      "description": "The first native in-app Multi-Account & Live Quota Switcher for Google Antigravity 2.0",
-      "homepageUrl": "",
-      "isFork": false,
-      "name": "antigravity-account-switcher",
-      "parent": null,
-      "repositoryTopics": null,
-      "stargazerCount": 9,
-      "updatedAt": "2026-11-17T12:16:45Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "",
-      "homepageUrl": "https://omid-io.github.io/FontWoW-2.0",
-      "isFork": true,
-      "name": "FontWoW-2.0",
-      "parent": {
-        "id": "R_kgDOTtlPqA",
-        "name": "FontWoW.github.io",
-        "owner": {
-          "id": "O_kgDOEqdKSw",
-          "login": "FontWoW"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-10-13T12:36:12Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-      "homepageUrl": "",
-      "isFork": true,
-      "name": "awesome-claude-code",
-      "parent": {
-        "id": "R_kgDOOcZjGQ",
-        "name": "awesome-claude-code",
-        "owner": {
-          "id": "U_kgDOCkLO-g",
-          "login": "hesreallyhim"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 0,
-      "updatedAt": "2026-11-02T13:15:09Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "The agent that grows with you",
-      "homepageUrl": "https://hermes-agent.nousresearch.com",
-      "isFork": true,
-      "name": "hermes-agent",
-      "parent": {
-        "id": "R_kgDOPRF1Gw",
-        "name": "hermes-agent",
-        "owner": {
-          "id": "O_kgDOB_9BPQ",
-          "login": "NousResearch"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-10-13T12:36:08Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "Smart RTL (Right-to-Left) UI patcher for Antigravity & Antigravity IDE with Persian, Arabic, and Hebrew typography support.",
-      "homepageUrl": "https://www.npmjs.com/package/antigravity-rtl",
-      "isFork": true,
-      "name": "antigravity-rtl",
-      "parent": {
-        "id": "R_kgDOTEq-fQ",
-        "name": "antigravity-rtl",
-        "owner": {
-          "id": "MDQ6VXNlcjI5MTQ5MjQ=",
-          "login": "mmnaderi"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-10-13T12:35:58Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
-      "homepageUrl": "https://docs.microsoft.com/dotnet/core/",
-      "isFork": true,
-      "name": "runtime",
-      "parent": {
-        "id": "MDEwOlJlcG9zaXRvcnkyMTA3MTYwMDU=",
-        "name": "runtime",
-        "owner": {
-          "id": "MDEyOk9yZ2FuaXphdGlvbjkxNDE5NjE=",
-          "login": "dotnet"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-10-13T12:36:35Z",
-      "visibility": "PUBLIC"
-    },
-    {
       "description": "An extremely fast Python package and project manager, written in Rust.",
       "homepageUrl": "https://docs.astral.sh/uv",
       "isFork": true,
@@ -304,84 +400,6 @@
       "repositoryTopics": null,
       "stargazerCount": 1,
       "updatedAt": "2026-10-13T12:36:36Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "Data validation using Python type hints",
-      "homepageUrl": "https://pydantic.dev/docs/validation",
-      "isFork": true,
-      "name": "pydantic",
-      "parent": {
-        "id": "MDEwOlJlcG9zaXRvcnk5MDE5NDYxNg==",
-        "name": "pydantic",
-        "owner": {
-          "id": "O_kgDOBpr0bw",
-          "login": "pydantic"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 0,
-      "updatedAt": "2026-10-31T09:25:12Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "🧹 حذف هوشمند تبلیغات، کالاهای سفارشی و اسپانسر شده از دیجی‌کالا | نمایش نتایج ۱۰۰٪ واقعی و ارگانیک",
-      "homepageUrl": "",
-      "isFork": false,
-      "name": "digikala-pure-search",
-      "parent": null,
-      "repositoryTopics": [
-        {
-          "name": "adblock"
-        },
-        {
-          "name": "adblocker"
-        },
-        {
-          "name": "digikala"
-        },
-        {
-          "name": "tampermonkey"
-        },
-        {
-          "name": "userscript"
-        },
-        {
-          "name": "anti-adblock"
-        },
-        {
-          "name": "chrome-extension"
-        },
-        {
-          "name": "ecommerce"
-        },
-        {
-          "name": "iran"
-        },
-        {
-          "name": "persian"
-        },
-        {
-          "name": "shopping-cart"
-        },
-        {
-          "name": "sponsored-products"
-        },
-        {
-          "name": "ublock-origin"
-        },
-        {
-          "name": "filter"
-        },
-        {
-          "name": "javascript"
-        },
-        {
-          "name": "price-filter"
-        }
-      ],
-      "stargazerCount": 9,
-      "updatedAt": "2026-12-05T16:19:47Z",
       "visibility": "PUBLIC"
     },
     {
