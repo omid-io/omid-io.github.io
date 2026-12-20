@@ -13,6 +13,54 @@
       "visibility": "PUBLIC"
     },
     {
+      "description": "Deterministic design contracts, component recipes, and WCAG AA evaluation gates for AI coding agents (Cursor, Claude Code, Windsurf, Antigravity).",
+      "homepageUrl": "https://omid-io.github.io/vibe-ui-suite/",
+      "isFork": false,
+      "name": "vibe-ui-suite",
+      "parent": null,
+      "repositoryTopics": [
+        {
+          "name": "accessibility"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "claude-code"
+        },
+        {
+          "name": "cursor"
+        },
+        {
+          "name": "design-systems"
+        },
+        {
+          "name": "nextjs15"
+        },
+        {
+          "name": "oklch"
+        },
+        {
+          "name": "rtl"
+        },
+        {
+          "name": "shadcn-ui"
+        },
+        {
+          "name": "tailwind"
+        },
+        {
+          "name": "ui-ux"
+        },
+        {
+          "name": "vibe-coding"
+        }
+      ],
+      "stargazerCount": 5,
+      "updatedAt": "2026-12-17T13:01:10Z",
+      "visibility": "PUBLIC"
+    },
+    {
       "description": "The complete UI enhancement, RTL & Persian/Arabic راست چین studio, workspace ergonomics, and BiDi typography for Google Antigravity & Antigravity IDE.",
       "homepageUrl": "https://www.npmjs.com/package/antigravity-ui",
       "isFork": false,
@@ -80,8 +128,38 @@
           "name": "rtl-support"
         }
       ],
-      "stargazerCount": 2,
-      "updatedAt": "2026-11-09T12:27:47Z",
+      "stargazerCount": 3,
+      "updatedAt": "2026-12-19T08:24:39Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Personal portfolio & engineering hub of Omid Zaferi (omid-io)",
+      "homepageUrl": "https://omid-io.github.io",
+      "isFork": false,
+      "name": "omid-io.github.io",
+      "parent": null,
+      "repositoryTopics": [
+        {
+          "name": "ai-engineer"
+        },
+        {
+          "name": "developer-portfolio"
+        },
+        {
+          "name": "full-stack"
+        },
+        {
+          "name": "github-pages"
+        },
+        {
+          "name": "portfolio"
+        },
+        {
+          "name": "software-architect"
+        }
+      ],
+      "stargazerCount": 1,
+      "updatedAt": "2026-11-08T04:48:49Z",
       "visibility": "PUBLIC"
     },
     {
@@ -253,36 +331,6 @@
       "visibility": "PUBLIC"
     },
     {
-      "description": "Personal portfolio & engineering hub of Omid Zaferi (omid-io)",
-      "homepageUrl": "https://omid-io.github.io",
-      "isFork": false,
-      "name": "omid-io.github.io",
-      "parent": null,
-      "repositoryTopics": [
-        {
-          "name": "ai-engineer"
-        },
-        {
-          "name": "developer-portfolio"
-        },
-        {
-          "name": "full-stack"
-        },
-        {
-          "name": "github-pages"
-        },
-        {
-          "name": "portfolio"
-        },
-        {
-          "name": "software-architect"
-        }
-      ],
-      "stargazerCount": 1,
-      "updatedAt": "2026-11-08T04:48:49Z",
-      "visibility": "PUBLIC"
-    },
-    {
       "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
       "homepageUrl": "",
       "isFork": true,
@@ -298,54 +346,6 @@
       "repositoryTopics": null,
       "stargazerCount": 0,
       "updatedAt": "2026-12-08T16:20:19Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "Deterministic design contracts, component recipes, and WCAG AA evaluation gates for AI coding agents (Cursor, Claude Code, Windsurf, Antigravity).",
-      "homepageUrl": "https://omid-io.github.io/vibe-ui-suite/",
-      "isFork": false,
-      "name": "vibe-ui-suite",
-      "parent": null,
-      "repositoryTopics": [
-        {
-          "name": "accessibility"
-        },
-        {
-          "name": "ai-agents"
-        },
-        {
-          "name": "claude-code"
-        },
-        {
-          "name": "cursor"
-        },
-        {
-          "name": "design-systems"
-        },
-        {
-          "name": "nextjs15"
-        },
-        {
-          "name": "oklch"
-        },
-        {
-          "name": "rtl"
-        },
-        {
-          "name": "shadcn-ui"
-        },
-        {
-          "name": "tailwind"
-        },
-        {
-          "name": "ui-ux"
-        },
-        {
-          "name": "vibe-coding"
-        }
-      ],
-      "stargazerCount": 4,
-      "updatedAt": "2026-12-06T01:06:54Z",
       "visibility": "PUBLIC"
     },
     {
