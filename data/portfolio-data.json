@@ -2,62 +2,177 @@
   "updated_at": "2026-09-23",
   "repos": [
     {
-      "description": "The first native in-app Multi-Account & Live Quota Switcher for Google Antigravity 2.0",
-      "homepageUrl": "",
+      "description": "✨ Ultra-Modern Glassmorphism Todo & Task Manager for Android built with 100% Jetpack Compose, Room Flow, Shamsi/Gregorian Dual-Calendar & Automated CI/CD.",
+      "homepageUrl": "https://github.com/omid-io/Android-Todo-App/releases",
       "isFork": false,
-      "name": "antigravity-account-monitor",
-      "parent": null,
-      "repositoryTopics": null,
-      "stargazerCount": 11,
-      "updatedAt": "2026-12-12T21:00:37Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "Deterministic design contracts, component recipes, and WCAG AA evaluation gates for AI coding agents (Cursor, Claude Code, Windsurf, Antigravity).",
-      "homepageUrl": "https://omid-io.github.io/vibe-ui-suite/",
-      "isFork": false,
-      "name": "vibe-ui-suite",
+      "name": "Android-Todo-App",
       "parent": null,
       "repositoryTopics": [
         {
-          "name": "accessibility"
+          "name": "glassmorphism"
         },
         {
-          "name": "ai-agents"
+          "name": "jetpack-compose"
         },
         {
-          "name": "claude-code"
+          "name": "kotlin"
         },
         {
-          "name": "cursor"
+          "name": "material3"
         },
         {
-          "name": "design-systems"
+          "name": "task-manager"
         },
         {
-          "name": "nextjs15"
+          "name": "todo-app"
         },
         {
-          "name": "oklch"
+          "name": "android"
         },
         {
-          "name": "rtl"
+          "name": "jalali-calendar"
         },
         {
-          "name": "shadcn-ui"
+          "name": "persian"
         },
         {
-          "name": "tailwind"
+          "name": "reminder-app"
         },
         {
-          "name": "ui-ux"
+          "name": "room-database"
         },
         {
-          "name": "vibe-coding"
+          "name": "shamsi"
         }
       ],
-      "stargazerCount": 5,
-      "updatedAt": "2026-12-17T13:01:10Z",
+      "stargazerCount": 2,
+      "updatedAt": "2026-10-13T12:36:14Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+      "homepageUrl": "https://ffroliva.github.io/gflow-cli/",
+      "isFork": true,
+      "name": "gflow-cli",
+      "parent": {
+        "id": "R_kgDOSYyvBQ",
+        "name": "gflow-cli",
+        "owner": {
+          "id": "MDQ6VXNlcjI1MDMzMzcx",
+          "login": "ffroliva"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-26T03:36:14Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
+      "homepageUrl": "https://docs.microsoft.com/dotnet/core/",
+      "isFork": true,
+      "name": "runtime",
+      "parent": {
+        "id": "MDEwOlJlcG9zaXRvcnkyMTA3MTYwMDU=",
+        "name": "runtime",
+        "owner": {
+          "id": "MDEyOk9yZ2FuaXphdGlvbjkxNDE5NjE=",
+          "login": "dotnet"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-26T17:16:24Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+      "homepageUrl": "https://playwright.dev",
+      "isFork": true,
+      "name": "playwright",
+      "parent": {
+        "id": "MDEwOlJlcG9zaXRvcnkyMjE5ODE4OTE=",
+        "name": "playwright",
+        "owner": {
+          "id": "MDEyOk9yZ2FuaXphdGlvbjYxNTQ3MjI=",
+          "login": "microsoft"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-26T03:36:17Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "homepageUrl": "https://openhands.dev",
+      "isFork": true,
+      "name": "OpenHands",
+      "parent": {
+        "id": "R_kgDOLfkiww",
+        "name": "OpenHands",
+        "owner": {
+          "id": "O_kgDODXdCcw",
+          "login": "OpenHands"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-24T01:47:10Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
+      "homepageUrl": "https://www.prisma.io",
+      "isFork": true,
+      "name": "orm",
+      "parent": {
+        "id": "MDEwOlJlcG9zaXRvcnkxOTI5MjU4MzM=",
+        "name": "orm",
+        "owner": {
+          "id": "MDEyOk9yZ2FuaXphdGlvbjE3MjE5Mjg4",
+          "login": "prisma"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-23T20:09:56Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
+      "homepageUrl": "",
+      "isFork": true,
+      "name": "telegram-mcp",
+      "parent": {
+        "id": "R_kgDOOL27Bw",
+        "name": "telegram-mcp",
+        "owner": {
+          "id": "MDQ6VXNlcjM2MzkyNzUx",
+          "login": "chigwell"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 1,
+      "updatedAt": "2026-11-07T22:07:21Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations.",
+      "homepageUrl": "https://learn.microsoft.com/ef/",
+      "isFork": true,
+      "name": "efcore",
+      "parent": {
+        "id": "MDEwOlJlcG9zaXRvcnkxNjE1Nzc0Ng==",
+        "name": "efcore",
+        "owner": {
+          "id": "MDEyOk9yZ2FuaXphdGlvbjkxNDE5NjE=",
+          "login": "dotnet"
+        }
+      },
+      "repositoryTopics": null,
+      "stargazerCount": 0,
+      "updatedAt": "2026-12-23T23:51:52Z",
       "visibility": "PUBLIC"
     },
     {
@@ -160,6 +275,65 @@
       ],
       "stargazerCount": 1,
       "updatedAt": "2026-11-08T04:48:49Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "The first native in-app Multi-Account & Live Quota Switcher for Google Antigravity 2.0",
+      "homepageUrl": "",
+      "isFork": false,
+      "name": "antigravity-account-monitor",
+      "parent": null,
+      "repositoryTopics": null,
+      "stargazerCount": 12,
+      "updatedAt": "2026-12-27T01:37:51Z",
+      "visibility": "PUBLIC"
+    },
+    {
+      "description": "Deterministic design contracts, component recipes, and WCAG AA evaluation gates for AI coding agents (Cursor, Claude Code, Windsurf, Antigravity).",
+      "homepageUrl": "https://omid-io.github.io/vibe-ui-suite/",
+      "isFork": false,
+      "name": "vibe-ui-suite",
+      "parent": null,
+      "repositoryTopics": [
+        {
+          "name": "accessibility"
+        },
+        {
+          "name": "ai-agents"
+        },
+        {
+          "name": "claude-code"
+        },
+        {
+          "name": "cursor"
+        },
+        {
+          "name": "design-systems"
+        },
+        {
+          "name": "nextjs15"
+        },
+        {
+          "name": "oklch"
+        },
+        {
+          "name": "rtl"
+        },
+        {
+          "name": "shadcn-ui"
+        },
+        {
+          "name": "tailwind"
+        },
+        {
+          "name": "ui-ux"
+        },
+        {
+          "name": "vibe-coding"
+        }
+      ],
+      "stargazerCount": 5,
+      "updatedAt": "2026-12-17T13:01:10Z",
       "visibility": "PUBLIC"
     },
     {
@@ -295,42 +469,6 @@
       "visibility": "PUBLIC"
     },
     {
-      "description": "The agent that grows with you",
-      "homepageUrl": "https://hermes-agent.nousresearch.com",
-      "isFork": true,
-      "name": "hermes-agent",
-      "parent": {
-        "id": "R_kgDOPRF1Gw",
-        "name": "hermes-agent",
-        "owner": {
-          "id": "O_kgDOB_9BPQ",
-          "login": "NousResearch"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-10-13T12:36:08Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps.",
-      "homepageUrl": "https://docs.microsoft.com/dotnet/core/",
-      "isFork": true,
-      "name": "runtime",
-      "parent": {
-        "id": "MDEwOlJlcG9zaXRvcnkyMTA3MTYwMDU=",
-        "name": "runtime",
-        "owner": {
-          "id": "MDEyOk9yZ2FuaXphdGlvbjkxNDE5NjE=",
-          "login": "dotnet"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-10-13T12:36:35Z",
-      "visibility": "PUBLIC"
-    },
-    {
       "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
       "homepageUrl": "",
       "isFork": true,
@@ -364,42 +502,6 @@
       "repositoryTopics": null,
       "stargazerCount": 0,
       "updatedAt": "2026-11-09T12:56:45Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
-      "homepageUrl": "",
-      "isFork": true,
-      "name": "telegram-mcp",
-      "parent": {
-        "id": "R_kgDOOL27Bw",
-        "name": "telegram-mcp",
-        "owner": {
-          "id": "MDQ6VXNlcjM2MzkyNzUx",
-          "login": "chigwell"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-11-07T22:07:21Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "An extremely fast Python package and project manager, written in Rust.",
-      "homepageUrl": "https://docs.astral.sh/uv",
-      "isFork": true,
-      "name": "uv",
-      "parent": {
-        "id": "R_kgDOKbIFZQ",
-        "name": "uv",
-        "owner": {
-          "id": "O_kgDOBulz1w",
-          "login": "astral-sh"
-        }
-      },
-      "repositoryTopics": null,
-      "stargazerCount": 1,
-      "updatedAt": "2026-10-13T12:36:36Z",
       "visibility": "PUBLIC"
     },
     {
@@ -505,54 +607,6 @@
       ],
       "stargazerCount": 3,
       "updatedAt": "2026-10-10T03:48:05Z",
-      "visibility": "PUBLIC"
-    },
-    {
-      "description": "✨ Ultra-Modern Glassmorphism Todo & Task Manager for Android built with 100% Jetpack Compose, Room Flow, Shamsi/Gregorian Dual-Calendar & Automated CI/CD.",
-      "homepageUrl": "https://github.com/omid-io/Android-Todo-App/releases",
-      "isFork": false,
-      "name": "Android-Todo-App",
-      "parent": null,
-      "repositoryTopics": [
-        {
-          "name": "glassmorphism"
-        },
-        {
-          "name": "jetpack-compose"
-        },
-        {
-          "name": "kotlin"
-        },
-        {
-          "name": "material3"
-        },
-        {
-          "name": "task-manager"
-        },
-        {
-          "name": "todo-app"
-        },
-        {
-          "name": "android"
-        },
-        {
-          "name": "jalali-calendar"
-        },
-        {
-          "name": "persian"
-        },
-        {
-          "name": "reminder-app"
-        },
-        {
-          "name": "room-database"
-        },
-        {
-          "name": "shamsi"
-        }
-      ],
-      "stargazerCount": 2,
-      "updatedAt": "2026-10-13T12:36:14Z",
       "visibility": "PUBLIC"
     },
     {
